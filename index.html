@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <meta name="description" content="Instant Fashion - an easygoing, responsive fashion storefront demo." />
+    <title>Instant Fashion - Style, on your schedule</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">A little something new for your everyday <span>✦</span> Free shipping on demo orders over INR 2,500</div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Instant Fashion home">instant<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">New in</a>
+        <a href="#shop" data-nav-category="Women">Women</a>
+        <a href="#shop" data-nav-category="Men">Men</a>
+        <a href="#story">Our point of view</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-control" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg>
+          <input id="search" type="search" placeholder="Search" autocomplete="off" />
+        </label>
+        <button class="icon-button bag-button" id="bag-open" type="button" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l1.1 12H3.9L5 8.5Z"></path><path d="M9 9V6.8a3 3 0 0 1 6 0V9"></path></svg>
+          <span class="bag-count" id="bag-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> The everyday edit / 01</p>
+          <h1 id="hero-title">Style, on<br /><em>your</em> schedule.</h1>
+          <p class="hero-text">Good pieces. Easy choices. Looks that feel like you, from the first coffee to the last plan.</p>
+          <a class="button button-dark" href="#shop">Explore the edit <span aria-hidden="true">↘</span></a>
+          <p class="hero-footnote">Thoughtful fits for wherever today takes you.</p>
+        </div>
+        <div class="hero-art" aria-label="Featured fashion looks">
+          <img class="hero-image hero-image-main" src="assets/fashion-01.webp" alt="Featured fashion look from the new collection" />
+          <div class="hero-stamp"><span>NEW<br />SEASON</span><b>IF</b></div>
+          <div class="hero-caption"><span>THE SOFT<br />STRUCTURE EDIT</span><span>01 / 04</span></div>
+          <img class="hero-image hero-image-detail" src="assets/fashion-02.webp" alt="A second look from the new collection" />
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Store highlights">
+        <span>Wear it your way</span><i>✳</i><span>Small details, big mood</span><i>✳</i><span>Find your next favourite</span><i>✳</i><span>Wear it your way</span>
+      </section>
+
+      <section class="shop-section page-wrap" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A good place to start</p>
+            <h2 id="shop-title">The new <em>arrivals</em></h2>
+          </div>
+          <p class="section-note">A considered mix of easy layers,<br />daily favourites, and weekend plans.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filters" role="group" aria-label="Filter products">
+            <button class="filter-chip active" type="button" data-category="All">Everything <span id="all-count">10</span></button>
+            <button class="filter-chip" type="button" data-category="Women">Women</button>
+            <button class="filter-chip" type="button" data-category="Men">Men</button>
+            <button class="filter-chip" type="button" data-category="Shoes">Shoes</button>
+            <button class="filter-chip" type="button" data-category="Saved">Saved <span id="saved-count">0</span></button>
+          </div>
+          <label class="sort-control">Sort by
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No pieces found. Try a different search or filter.</p>
+      </section>
+
+      <section class="story-section" id="story">
+        <div class="story-image"><img src="assets/fashion-08.webp" alt="A relaxed, everyday fashion look" loading="lazy" /></div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A note from Instant</p>
+          <h2>Less getting ready.<br /><em>More being there.</em></h2>
+          <p>Instant Fashion is a small storefront concept built around a simple idea: your wardrobe should make the day feel easier. Find a piece, make it yours, and get on with the good part.</p>
+          <a href="#shop" class="text-link">Find your next favourite <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="newsletter page-wrap" id="newsletter">
+        <div><p class="eyebrow">A good thing, now and then</p><h2>Get the <em>good notes.</em></h2></div>
+        <form id="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" placeholder="Your email address" required />
+          <button type="submit" aria-label="Join the list">Join us <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Demo form - no email is sent.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#top">instant<span>.</span></a>
+      <p>Easy style for every version of today.</p>
+      <div class="footer-meta"><span>Independent storefront demo</span><a href="https://github.com/masterlegendd07-creator">GitHub ↗</a><span>© 2026 Instant Fashion</span></div>
+    </footer>
+
+    <dialog class="bag-dialog" id="bag-dialog" aria-labelledby="bag-title">
+      <div class="bag-head"><div><p class="eyebrow">Your picks</p><h2 id="bag-title">Shopping bag <span id="bag-title-count">(0)</span></h2></div><button class="close-button" id="bag-close" type="button" aria-label="Close shopping bag">×</button></div>
+      <div id="bag-items" class="bag-items"></div>
+      <div class="bag-bottom"><p><span>Subtotal</span><b id="bag-subtotal">INR 0</b></p><button class="button button-dark" id="checkout" type="button">Continue to checkout <span aria-hidden="true">↗</span></button><small>Demo only - checkout is not connected.</small></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
